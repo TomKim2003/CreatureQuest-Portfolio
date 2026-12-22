@@ -129,3 +129,11 @@ Challenge Lucifer in a two-phase final boss battle.
 **Phase 2**
 
 ![Lucifer Phase 2](Screenshot/Lucifer%20Phase%202.png)
+
+## Game Design Document
+
+The final Game Design Document provides detailed information
+about the game concept, gameplay mechanics, combat systems,
+level design, technical implementation, and asset credits.
+
+[View the Game Design Document (PDF)](Document/CreatureQuest-GameDesignDocument.pdf)
