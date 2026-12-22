@@ -86,27 +86,46 @@ boss encounters.
 
 ## Gameplay Screenshots
 
-Coming soon.
+## Gameplay Screenshots
 
-## Game Design Document
+### Creature Taming
 
-Coming soon.
+Capture wild creatures and build your own team.
 
-## Promotional Materials
+![Creature Taming](Screenshot/Tame.png)
 
-Coming soon.
+### Turn-Based Combat
 
-## Credits
+Use different creatures and skills to defeat enemies.
 
-Creature Quest uses RPG Maker MZ assets and selected
-third-party graphical assets.
+![Turn-Based Combat](Screenshot/Battle.png)
 
-Detailed asset credits and development disclosures are
-included in the Game Design Document.
+### Trial of Wisdom
 
-## Repository Notice
+Navigate an ice-sliding puzzle to find the correct path.
 
-This repository serves as a game development portfolio.
+![Ice Puzzle](Screenshot/Ice%20Puzzle.png)
 
-The complete editable project and third-party asset files
-are not publicly distributed through this repository.
+### Trial of Insight
+
+Discover clues and activate buttons in the correct order.
+
+![Button Maze](Screenshot/Button%20Maze.png)
+
+### Trial of Balance
+
+Push rocks onto matching platforms to unlock the path.
+
+![Rock Puzzle](Screenshot/Rock%20Puzzle.png)
+
+### Final Boss - Lucifer
+
+Challenge Lucifer in a two-phase final boss battle.
+
+**Phase 1**
+
+![Lucifer Phase 1](Screenshot/Lucifer%20Phase%201.png)
+
+**Phase 2**
+
+![Lucifer Phase 2](Screenshot/Lucifer%20Phase%202.png)
