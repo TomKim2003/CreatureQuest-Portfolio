@@ -137,3 +137,11 @@ about the game concept, gameplay mechanics, combat systems,
 level design, technical implementation, and asset credits.
 
 [View the Game Design Document (PDF)](Document/CreatureQuest-GameDesignDocument.pdf)
+
+## Promotional Materials
+
+The promotional materials introduce the game's story,
+creature collection, combat mechanics, puzzle trials,
+and final boss battle through visual presentations.
+
+[View the Promotional Materials (PDF)](Document/CreatureQuest-PromotionalMaterials.pdf)
